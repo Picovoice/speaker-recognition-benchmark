@@ -1,8 +1,8 @@
 {
-  "EER": 0.0,
-  "size_bytes": 4689920,
-  "process_time": 5.151838047197089,
+  "EER": 0.00010122482032594392,
+  "size_bytes": 4698112,
+  "process_time": 4.985794779378921,
   "audio_time": 788.5440000000007,
-  "enroll_process_time": 2.2667696040589362,
+  "enroll_process_time": 2.0844658908899873,
   "enroll_audio_time": 337.37600000000026
 }

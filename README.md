@@ -108,7 +108,7 @@ RAM, and NVMe storage.
 
 |     Engine      |   EER   |
 |:---------------:|:-------:|
-| Picovoice Eagle |  0.18%  |
+| Picovoice Eagle |  0.15%  |
 |   SpeechBrain   |  0.70%  |
 |    pyannote     |  0.49%  |
 
@@ -118,7 +118,7 @@ RAM, and NVMe storage.
 
 |     Engine      | Model Size |
 |:---------------:|:----------:|
-| Picovoice Eagle |   4.48MB   |
+| Picovoice Eagle |   4.44MB   |
 |   SpeechBrain   |  117.48MB  |
 |    pyannote     |  46.45MB   |
 
